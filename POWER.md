@@ -18,7 +18,16 @@ keywords:
 
 # Claro UI · Design 2025 (Claro Atlas)
 
-Power independiente con el estándar de diseño UX/UI **Claro Atlas**. Complementa al power core `amx-core-dev-standard` (Regla 15).
+Power independiente con el estándar de diseño UX/UI **Claro Atlas**. Se apoya en `amx-core-dev-standard` (deseable, no obligatorio): si no está instalado, sugiere instalarlo, pero continúa sin bloquear. Las reglas de frontend del core (recursos 100% locales sin CDN, `package.json` para Jenkins) se aplican junto con este estándar.
+
+## Cuándo se activa (solo bajo demanda)
+
+Aunque el power esté instalado, **NO** aplicar Claro Atlas por defecto. Úsalo únicamente si:
+
+- El usuario lo invoca explícitamente (slash `/01-claro-atlas-contrato` o `#` en el chat), o
+- El usuario menciona que quiere **rediseñar** una interfaz o **usar el estándar Claro / Claro Atlas**.
+
+En cualquier otro caso (cambios de front, pantallas existentes, otras tareas) ignorar este power y no proponer rediseños ni cargar el contrato. Al activarse, usar Claro Atlas como base para definir el plan de la pantalla.
 
 ## Qué incluye
 
@@ -31,7 +40,7 @@ Power independiente con el estándar de diseño UX/UI **Claro Atlas**. Complemen
 
 ## Onboarding
 
-1. Antes de crear o rediseñar una pantalla, leer `steering/01-claro-atlas-contrato.md` y consultar la sección correspondiente de `assets/claro-atlas.html`.
+1. Una vez activado según la sección anterior, y antes de crear o rediseñar una pantalla, leer `steering/01-claro-atlas-contrato.md` y consultar la sección correspondiente de `assets/claro-atlas.html`.
 2. En proyectos de front nuevos, copiar los assets a la carpeta local servida (ej. `public/`) y consumirlos localmente, nunca por CDN.
 3. Ante solicitudes fuera del catálogo, aplicar el protocolo de gobernanza del contrato y pedir confirmación al usuario.
 
@@ -39,7 +48,7 @@ Power independiente con el estándar de diseño UX/UI **Claro Atlas**. Complemen
 
 | Intención del usuario | Carga |
 |---|---|
-| Crear o rediseñar interfaces/pantallas | `steering/01-claro-atlas-contrato.md` |
+| Invocación explícita (slash/`#`) o petición de rediseñar / usar el estándar Claro | `steering/01-claro-atlas-contrato.md` |
 
 ## Metadatos del Power
 

@@ -1,3 +1,7 @@
+---
+inclusion: manual
+---
+
 # 🧭 STEERING DE DISEÑO - ATLAS (Claro 2026) - VERSIÓN AGENTE UNIVERSAL 4.0
 ## Estándar Oficial para Creación de Pantallas y Rediseño de Interfaces — Claro Atlas Native CSS
 
