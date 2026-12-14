@@ -37,6 +37,7 @@ En cualquier otro caso (cambios de front, pantallas existentes, otras tareas) ig
 | `assets/claro-atlas.html` | Maqueta viva y fuente canónica de componentes HTML/CSS. |
 | `assets/color-icons/`, `assets/font-icons/`, `assets/fonts/` | Assets locales (íconos y fuentes). |
 | `mcp.json` | MCP mínimo (sin servidores). |
+| `install-power.sh` | Instalador local opcional para macOS/Linux (registra el power en `~/.kiro`). |
 
 ## Onboarding
 
